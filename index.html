@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prashant Vilas Nate | Financial Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            background-color: #0b1120;
+            color: #f8fafc;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        .card-bg {
+            background-color: #131c31;
+            border: 1px solid #1e293b;
+        }
+        .accent-yellow {
+            background-color: #facc15;
+            color: #0b1120;
+        }
+        .accent-yellow:hover {
+            background-color: #eab308;
+        }
+        .hero-photo-frame {
+            background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 60%, #facc15 100%);
+            padding: 3px;
+            border-radius: 1.5rem;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-yellow-400 selection:text-slate-900">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0b1120]/90 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-bold text-lg tracking-tight">
+                <span class="w-3 h-3 bg-yellow-400 rounded-sm inline-block"></span>
+                <span>Prashant Nate</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300 font-medium">
+                <a href="#home" class="text-white bg-slate-800 px-3 py-1.5 rounded-lg">Home</a>
+                <a href="#about" class="hover:text-yellow-400 transition">About</a>
+                <a href="#skills" class="hover:text-yellow-400 transition">Skills</a>
+                <a href="#experience" class="hover:text-yellow-400 transition">Experience</a>
+                <a href="#projects" class="hover:text-yellow-400 transition">Projects</a>
+                <a href="#certificates" class="hover:text-yellow-400 transition">Certificates</a>
+                <a href="#contact" class="hover:text-yellow-400 transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://www.linkedin.com/in/prashantnate/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-full card-bg flex items-center justify-center text-slate-300 hover:text-yellow-400 hover:border-yellow-400 transition">
+                    <i class="fa-brands fa-linkedin-in text-sm"></i>
+                </a>
+                <a href="resume.pdf" download class="accent-yellow font-semibold text-sm px-4 py-2 rounded-lg flex items-center gap-1.5 transition shadow-md">
+                    <span>Resume</span>
+                    <i class="fa-solid fa-arrow-down text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <!-- Left Content -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/70 border border-emerald-700/50 text-emerald-400 text-xs font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>Open to Financial Analyst, Equity Research & Finance Ops roles</span>
+                </div>
+
+                <div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
+                        Prashant Vilas <span class="text-blue-500">Nate</span>
+                    </h1>
+                    <p class="text-xl sm:text-2xl font-bold text-yellow-400 mt-2">
+                        Financial Analyst &amp; Modeling Enthusiast
+                    </p>
+                </div>
+
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    I transform raw financial statements and operational data into structured 3-statement financial models, DCF valuations, and interactive Power BI dashboards that support clear, data-backed investment and business decisions.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                    <a href="#contact" class="accent-yellow font-semibold text-sm px-5 py-3 rounded-lg transition shadow-lg">
+                        Get in Touch
+                    </a>
+                    <a href="#projects" class="card-bg hover:border-slate-500 text-white font-medium text-sm px-5 py-3 rounded-lg transition">
+                        View Financial Models
+                    </a>
+                    <a href="resume.pdf" download class="card-bg hover:border-slate-500 text-slate-200 font-medium text-sm px-5 py-3 rounded-lg flex items-center gap-2 transition">
+                        <span>Download Resume</span>
+                        <i class="fa-solid fa-arrow-down text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Core Tool Pills -->
+                <div class="flex flex-wrap gap-2.5 pt-2">
+                    <span class="card-bg px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300">Financial Modeling</span>
+                    <span class="card-bg px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300">DCF Valuation</span>
+                    <span class="card-bg px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300">Advanced Excel</span>
+                    <span class="card-bg px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300">Power BI</span>
+                    <span class="card-bg px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-300">SQL &amp; Python</span>
+                </div>
+            </div>
+
+            <!-- Right Photo Frame with Floating Badges -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-full max-w-sm">
+                    <div class="hero-photo-frame shadow-2xl">
+                        <div class="bg-[#11192e] rounded-[1.35rem] overflow-hidden aspect-[4/4.3] flex items-end justify-center relative">
+                            <img src="photo.jpeg" alt="Prashant Vilas Nate" class="w-full h-full object-cover object-top" onerror="this.src='https://via.placeholder.com/400x430/131c31/facc15?text=Rename+Photo+to+photo.jpg'">
+                        </div>
+                    </div>
+
+                    <!-- Top-Right Floating Badge -->
+                    <div class="absolute -top-4 -right-3 sm:-right-5 card-bg px-4 py-3 rounded-xl shadow-xl border border-slate-700">
+                        <p class="text-xl font-extrabold text-white leading-none">5+</p>
+                        <p class="text-xs text-slate-400 mt-1">Valuation &amp; BI Projects</p>
+                    </div>
+
+                    <!-- Bottom-Left Floating Badge -->
+                    <div class="absolute -bottom-4 -left-3 sm:-left-5 card-bg px-4 py-3 rounded-xl shadow-xl border border-slate-700">
+                        <p class="text-xl font-extrabold text-white leading-none">5+</p>
+                        <p class="text-xs text-slate-400 mt-1">Certifications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom 4-Column Stats Bar -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14">
+            <div class="card-bg rounded-2xl p-6 text-center">
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">4+</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">3-Statement &amp; DCF Models</p>
+            </div>
+            <div class="card-bg rounded-2xl p-6 text-center">
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">14 Mos</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Precision Ops Experience at GIA</p>
+            </div>
+            <div class="card-bg rounded-2xl p-6 text-center">
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">100%</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">First-Principles Audit Discipline</p>
+            </div>
+            <div class="card-bg rounded-2xl p-6 text-center">
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">FMVA + AI</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">IMS Proschool Trained</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-slate-800/80">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-7 space-y-4">
+                <h2 class="text-2xl sm:text-3xl font-bold text-white">About <span class="text-yellow-400">Me</span></h2>
+                <p class="text-slate-300 leading-relaxed">
+                    I am a Bachelor of Commerce (B.Com) graduate from Siddharth College, Mumbai University, transitioning into core finance after 14 months of high-precision laboratory operations experience at the Gemological Institute of America (GIA), Mumbai.
+                </p>
+                <p class="text-slate-300 leading-relaxed">
+                    Having completed the <strong class="text-white">Financial Modeling with AI (FMVA + AI)</strong> program at IMS Proschool, I specialize in building dynamic 3-statement financial models, DCF and relative valuations, SQL data queries, and interactive Power BI dashboards. My background in strict discrepancy detection at GIA translates directly into thorough financial auditing and clean model architecture.
+                </p>
+            </div>
+            <div class="lg:col-span-5 card-bg rounded-2xl p-6 space-y-4">
+                <h3 class="text-lg font-bold text-yellow-400 flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap"></i> Education &amp; Core Training
+                </h3>
+                <div class="border-l-2 border-blue-500 pl-4 space-y-1">
+                    <p class="font-semibold text-white">Financial Modeling with AI (FMVA + AI)</p>
+                    <p class="text-xs text-slate-400">IMS Proschool Pvt. Ltd. • 2026</p>
+                </div>
+                <div class="border-l-2 border-slate-600 pl-4 space-y-1">
+                    <p class="font-semibold text-white">Bachelor of Commerce (B.Com)</p>
+                    <p class="text-xs text-slate-400">Siddharth College, Mumbai University • 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-slate-800/80">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-8">Technical &amp; Finance <span class="text-yellow-400">Skills</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="card-bg rounded-2xl p-6 space-y-3">
+                <div class="w-10 h-10 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white">Financial Analysis &amp; Valuation</h3>
+                <ul class="text-sm text-slate-300 space-y-2">
+                    <li>• 3-Statement Financial Modeling</li>
+                    <li>• DCF &amp; Relative Valuation (P/E, EV/EBITDA)</li>
+                    <li>• Equity Research &amp; Peer Benchmarking</li>
+                    <li>• Ratio, Working Capital &amp; XIRR Analysis</li>
+                </ul>
+            </div>
+
+            <div class="card-bg rounded-2xl p-6 space-y-3">
+                <div class="w-10 h-10 rounded-lg bg-yellow-400/10 text-yellow-400 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white">Data Analytics &amp; BI Tools</h3>
+                <ul class="text-sm text-slate-300 space-y-2">
+                    <li>• Advanced Excel (XLOOKUP, Pivot, Macros)</li>
+                    <li>• Power BI Desktop &amp; Power Query</li>
+                    <li>• SQL (MySQL Queries, Joins, Aggregations)</li>
+                    <li>• Python (Pandas, NumPy, Jupyter Notebook)</li>
+                </ul>
+            </div>
+
+            <div class="card-bg rounded-2xl p-6 space-y-3">
+                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white">Accounting &amp; Operations</h3>
+                <ul class="text-sm text-slate-300 space-y-2">
+                    <li>• TallyPrime with GST Compliance</li>
+                    <li>• Quality Control &amp; Discrepancy Detection</li>
+                    <li>• SOP Adherence &amp; Daily Operational Logs</li>
+                    <li>• AI-Assisted Financial Research Workflows</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-slate-800/80">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-8">Work <span class="text-yellow-400">Experience</span></h2>
+        <div class="card-bg rounded-2xl p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-800">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Laboratory Assistant – Weights &amp; Measurements</h3>
+                    <p class="text-yellow-400 font-medium text-sm">Gemological Institute of America (GIA), Mumbai</p>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-800 text-slate-300 w-fit">
+                    June 2025 – August 2026 (14 Months)
+                </span>
+            </div>
+            <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-slate-300">
+                <li>• Operated high-precision automated measurement instruments and maintained accurate daily operational logs in Excel.</li>
+                <li>• Earned formal <strong class="text-white">Management Appreciation</strong> for exceptional accuracy and proactive discrepancy detection in high-volume workflows.</li>
+                <li>• Transitioned from a 6-month contract role (via PERSOLKELLY India) to a permanent position at GIA based on consistent performance and reliability.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-slate-800/80">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white">Featured <span class="text-yellow-400">Projects</span></h2>
+                <p class="text-sm text-slate-400 mt-1">Equity research reports, valuation models, and interactive BI dashboards</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Project 1 (Direct PDF Link) -->
+            <div class="card-bg rounded-2xl p-6 flex flex-col justify-between hover:border-yellow-400/50 transition">
+                <div>
+                    <div class="flex items-center justify-between text-xs text-yellow-400 font-semibold mb-2">
+                        <span>EQUITY RESEARCH &amp; VALUATION</span>
+                        <span>Excel • DCF • PDF Report</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Polycab India Ltd. – Fundamental &amp; DCF Valuation</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                        Built a complete 3-statement financial model, WACC and terminal value DCF valuation, and peer multiple comparison report with an executive presentation deck.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+                    <span class="text-slate-400">Valuation Report (PDF)</span>
+                    <a href="polycab.pdf" target="_blank" class="text-yellow-400 font-semibold hover:underline">Open PDF Report →</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="card-bg rounded-2xl p-6 flex flex-col justify-between hover:border-yellow-400/50 transition">
+                <div>
+                    <div class="flex items-center justify-between text-xs text-blue-400 font-semibold mb-2">
+                        <span>SECTOR MODELING</span>
+                        <span>Excel • Unit Economics</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">IndiGo, TCS &amp; Godawari Power Financial Models</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                        Modeled sector-specific operational drivers—aviation unit economics (ASK, RASK, CASK), IT margin dynamics, and steel value chain metrics—paired with relative valuation.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+                    <span class="text-slate-400">3-Statement &amp; Peer Analysis</span>
+                    <span class="text-slate-300 font-medium">Excel Workbook</span>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="card-bg rounded-2xl p-6 flex flex-col justify-between hover:border-yellow-400/50 transition">
+                <div>
+                    <div class="flex items-center justify-between text-xs text-emerald-400 font-semibold mb-2">
+                        <span>BUSINESS INTELLIGENCE</span>
+                        <span>Power BI • Power Query</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Interactive Retail Sales Breakdown Dashboard</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                        Cleaned and transformed multi-table retail sales datasets using Power Query and designed dynamic KPI cards, regional trend visuals, and category drill-downs.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+                    <span class="text-slate-400">Data Visualization</span>
+                    <span class="text-slate-300 font-medium">Power BI</span>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="card-bg rounded-2xl p-6 flex flex-col justify-between hover:border-yellow-400/50 transition">
+                <div>
+                    <div class="flex items-center justify-between text-xs text-purple-400 font-semibold mb-2">
+                        <span>PORTFOLIO BACKTESTING</span>
+                        <span>Excel • XIRR Modeling</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">10-Year Mutual Fund XIRR &amp; Scenario Model</h3>
+                    <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                        Evaluated 10-year historical SIP/lump-sum XIRR backtesting and built bull, base, and bear future return projections for Parag Parikh Flexi Cap Fund.
+                    </p>
+                </div>
+                <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+                    <span class="text-slate-400">Quantitative Analysis</span>
+                    <span class="text-slate-300 font-medium">Financial Model</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-slate-800/80">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-8">Verified <span class="text-yellow-400">Certifications</span></h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="card-bg p-5 rounded-xl">
+                <p class="text-xs text-yellow-400 font-semibold">Dec 2026</p>
+                <h3 class="font-bold text-white mt-1">Financial Modeling with AI (FMVA + AI)</h3>
+                <p class="text-xs text-slate-400 mt-1">IMS Proschool Pvt. Ltd.</p>
+            </div>
+            <div class="card-bg p-5 rounded-xl">
+                <p class="text-xs text-yellow-400 font-semibold">Nov 2026</p>
+                <h3 class="font-bold text-white mt-1">Certificate in Business Analytics</h3>
+                <p class="text-xs text-slate-400 mt-1">Medhavi Skills University &amp; IMS Proschool</p>
+            </div>
+            <div class="card-bg p-5 rounded-xl">
+                <p class="text-xs text-yellow-400 font-semibold">Oct 2026</p>
+                <h3 class="font-bold text-white mt-1">Certificate in SQL &amp; Python</h3>
+                <p class="text-xs text-slate-400 mt-1">Medhavi Skills University &amp; IMS Proschool</p>
+            </div>
+            <div class="card-bg p-5 rounded-xl">
+                <p class="text-xs text-yellow-400 font-semibold">Sep 2026</p>
+                <h3 class="font-bold text-white mt-1">Fundamentals of Financial Analysis</h3>
+                <p class="text-xs text-slate-400 mt-1">Medhavi Skills University &amp; IMS Proschool</p>
+            </div>
+            <div class="card-bg p-5 rounded-xl">
+                <p class="text-xs text-yellow-400 font-semibold">Sep 2023</p>
+                <h3 class="font-bold text-white mt-1">Accounts Assistant (TallyPrime with GST)</h3>
+                <p class="text-xs text-slate-400 mt-1">Bharatiya Vidya Bhavan's</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 border-t border-slate-800/80">
+        <div class="card-bg rounded-2xl p-8 text-center space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-bold text-white">Let's Connect</h2>
+            <p class="text-slate-300 max-w-xl mx-auto text-sm sm:text-base">
+                Looking for an analytical, detail-oriented fresher in Financial Analysis, Equity Research, or Finance Operations in Mumbai (On-site / Hybrid / Remote).
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-2">
+                <a href="mailto:nateprashant60@gmail.com" class="accent-yellow font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i> nateprashant60@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/prashantnate/" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm px-6 py-3 rounded-lg inline-flex items-center gap-2 transition">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn Profile
+                </a>
+            </div>
+            <p class="text-xs text-slate-500 pt-6">
+                © 2026 Prashant Vilas Nate • Kandivali East, Mumbai
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
