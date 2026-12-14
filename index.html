@@ -485,14 +485,14 @@
             </div>
         </div>
 
-        <!-- Featured Project Showcase Box (Matches Screenshot 32 Layout) -->
+        <!-- Featured Project Showcase Box -->
         <div class="card-bg rounded-3xl p-6 sm:p-10 shadow-2xl">
             <div id="project-display" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <!-- Populated dynamically via JS -->
             </div>
         </div>
 
-        <!-- Carousel Controls (Dots + Arrows like Screenshot 32) -->
+        <!-- Carousel Controls -->
         <div class="flex items-center justify-between mt-6">
             <div class="flex items-center gap-2" id="carousel-dots">
                 <button onclick="setProject(0)" class="dot-btn h-2.5 w-8 rounded-full bg-yellow-400 transition-all"></button>
@@ -575,7 +575,7 @@
         }
         typeEffect();
 
-        // 2. Radar Chart for Tool Proficiency (Matches Screenshot 29)
+        // 2. Radar Chart for Tool Proficiency
         const ctx = document.getElementById('skillsRadarChart').getContext('2d');
         new Chart(ctx, {
             type: 'radar',
@@ -630,23 +630,23 @@
                 ]
             },
             {
-                badge: "MS Excel • Oct 2026",
-                title: "Mutual Fund SIP & Return Projection Model — Parag Parikh Flexi Cap Fund",
-                desc: "Backtested 10-year historical returns with dynamic XIRR formulas. Used Scenario Manager and Data Tables to compare outcomes across return assumptions.",
-                tags: ["XIRR Formulas", "Scenario Manager", "Data Tables", "10-Yr Backtest"],
+                badge: "MS Excel & Deck • Oct 2026",
+                title: "Mutual Fund SIP & Return Projection Model – Parag Parikh Flexi Cap Fund",
+                desc: "Empirical 10-year backtest of a ₹10,000 monthly SIP (Oct 2016 – Oct 2026) across 2,463 AMFI NAV data points, delivering 16.46% XIRR and a ₹28.56 Lakh corpus with multi-scenario sensitivity modeling.",
+                tags: ["XIRR Backtest", "Scenario Analysis", "Excel Model", "Presentation"],
                 metrics: [
-                    { val: "10 Yrs", label: "Historical Backtest" },
-                    { val: "XIRR", label: "Cash Flow Return Metric" },
-                    { val: "3 Cases", label: "Scenario Modeling" }
+                    { val: "16.46%", label: "Actual XIRR" },
+                    { val: "₹28.56L", label: "Final Corpus" },
+                    { val: "5 Cases", label: "Scenario Modeling" }
                 ],
-                primaryBtn: { text: "View on LinkedIn", link: "https://www.linkedin.com/in/prashantnate/" },
-                secondaryBtn: null,
+                primaryBtn: { text: "View Presentation (PDF)", link: "PPFAS-10Y-SIP-Analysis.pdf" },
+                secondaryBtn: { text: "Download Excel Model (.xlsx)", link: "PPFAS-10Y-SIP-Model.xlsx", download: true },
                 previewTitle: "SIP & Scenario Model Architecture",
                 previewPoints: [
-                    "Dynamic monthly SIP cash flow schedule over a 10-year horizon",
-                    "Exact annualized return calculation using Excel XIRR",
-                    "Excel Scenario Manager for Bull, Base & Bear market cases",
-                    "Two-way Data Tables testing SIP amount vs. expected CAGR"
+                    "121-month historical SIP backtest (₹12.10L invested → ₹28.56L corpus) using AMFI Direct NAV",
+                    "Dynamic interactive SIP calculator comparing Bank FD (7.5%) vs. equity scenarios (12%–18%)",
+                    "Rupee-cost averaging analysis across market drawdowns (Apr 2020 COVID dip vs. Jan 2026 peak)",
+                    "Executive 7-slide presentation deck paired with 4-tab institutional Excel financial model"
                 ]
             },
             {
@@ -686,6 +686,10 @@
             `).join("");
             const pointsHtml = p.previewPoints.map(pt => `<li class="flex items-start gap-2.5"><span class="text-yellow-400 mt-0.5">✓</span><span>${pt}</span></li>`).join("");
 
+            const secondaryAttr = p.secondaryBtn
+                ? (p.secondaryBtn.download ? 'download' : 'target="_blank" rel="noopener noreferrer"')
+                : '';
+
             document.getElementById("project-display").innerHTML = `
                 <div class="lg:col-span-6 space-y-5">
                     <span class="inline-block bg-yellow-400/10 border border-yellow-400/30 text-yellow-400 text-xs font-semibold px-3 py-1 rounded-full">${p.badge}</span>
@@ -694,8 +698,8 @@
                     <div class="flex flex-wrap gap-2">${tagsHtml}</div>
                     <div class="grid grid-cols-3 gap-3 pt-1">${metricsHtml}</div>
                     <div class="flex flex-wrap gap-3 pt-2">
-                        <a href="${p.primaryBtn.link}" target="_blank" class="accent-yellow font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition">${p.primaryBtn.text}</a>
-                        ${p.secondaryBtn ? `<a href="${p.secondaryBtn.link}" target="_blank" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition">${p.secondaryBtn.text}</a>` : ''}
+                        <a href="${p.primaryBtn.link}" target="_blank" rel="noopener noreferrer" class="accent-yellow font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition">${p.primaryBtn.text}</a>
+                        ${p.secondaryBtn ? `<a href="${p.secondaryBtn.link}" ${secondaryAttr} class="bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition">${p.secondaryBtn.text}</a>` : ''}
                     </div>
                 </div>
                 <div class="lg:col-span-6">
