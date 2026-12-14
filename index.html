@@ -147,7 +147,7 @@
                     </div>
 
                     <div class="absolute -top-4 -right-3 sm:-right-5 card-bg px-4 py-3 rounded-xl shadow-xl">
-                        <p class="text-xl font-extrabold text-white leading-none">3</p>
+                        <p class="text-xl font-extrabold text-white leading-none">2</p>
                         <p class="text-xs text-slate-400 mt-1">Core Finance Projects</p>
                     </div>
 
@@ -162,8 +162,8 @@
         <!-- Bottom 4-Column Stats Bar (Year Format) -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14">
             <div class="card-bg rounded-2xl p-6 text-center">
-                <p class="text-2xl sm:text-3xl font-extrabold text-white">3</p>
-                <p class="text-xs sm:text-sm text-slate-400 mt-1">Valuation &amp; BI Projects</p>
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">2</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Valuation &amp; SIP Projects</p>
             </div>
             <div class="card-bg rounded-2xl p-6 text-center">
                 <p class="text-2xl sm:text-3xl font-extrabold text-white">1+ Year</p>
@@ -464,7 +464,7 @@
         </div>
     </section>
 
-    <!-- 04 - SELECTED PROJECTS (EXACT 3 RESUME PROJECTS IN INTERACTIVE VIEWER) -->
+    <!-- 04 - SELECTED PROJECTS (EXACT 2 RESUME PROJECTS IN INTERACTIVE VIEWER) -->
     <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-slate-800/80">
         <div class="flex items-center gap-3 text-xs font-bold tracking-widest text-sky-400 uppercase mb-4">
             <span class="w-8 h-[2px] bg-sky-400"></span>
@@ -477,11 +477,11 @@
                     Selected <span class="text-sky-400">projects.</span>
                 </h2>
                 <p class="text-slate-400 text-sm sm:text-base mt-2">
-                    All 3 core finance &amp; analytics projects from my portfolio. Switch using arrows or dots below.
+                    Core equity research &amp; financial modeling projects from my portfolio. Switch using arrows or dots below.
                 </p>
             </div>
             <div class="text-xs font-mono text-slate-400">
-                Project <span id="project-counter" class="text-yellow-400 font-bold">1</span> of 3
+                Project <span id="project-counter" class="text-yellow-400 font-bold">1</span> of 2
             </div>
         </div>
 
@@ -497,7 +497,6 @@
             <div class="flex items-center gap-2" id="carousel-dots">
                 <button onclick="setProject(0)" class="dot-btn h-2.5 w-8 rounded-full bg-yellow-400 transition-all"></button>
                 <button onclick="setProject(1)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
-                <button onclick="setProject(2)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
             </div>
 
             <div class="flex items-center gap-3">
@@ -607,7 +606,7 @@
             }
         });
 
-        // 3. Exact 3 Resume Projects Carousel
+        // 3. Exact 2 Core Projects Carousel
         const projects = [
             {
                 badge: "MS Excel • Nov 2026 – Dec 2026",
@@ -647,26 +646,6 @@
                     "Dynamic interactive SIP calculator comparing Bank FD (7.5%) vs. equity scenarios (12%–18%)",
                     "Rupee-cost averaging analysis across market drawdowns (Apr 2020 COVID dip vs. Jan 2026 peak)",
                     "Executive 7-slide presentation deck paired with 4-tab institutional Excel financial model"
-                ]
-            },
-            {
-                badge: "Power BI (Power Query) • Sep 2026",
-                title: "Online Retail Sales Breakdown",
-                desc: "Cleaned raw transaction data, fixed formatting gaps, and grouped categories for clear bar-chart reporting.",
-                tags: ["Power BI", "Power Query", "Data Cleaning", "Category Reporting"],
-                metrics: [
-                    { val: "ETL", label: "Power Query Pipeline" },
-                    { val: "Clean", label: "Zero Formatting Gaps" },
-                    { val: "Visual", label: "Bar-Chart Breakdown" }
-                ],
-                primaryBtn: { text: "View on LinkedIn", link: "https://www.linkedin.com/in/prashantnate/" },
-                secondaryBtn: null,
-                previewTitle: "Power Query & Reporting Workflow",
-                previewPoints: [
-                    "Removed nulls, duplicates & inconsistent date/text formats",
-                    "Standardized product categories for clean aggregation",
-                    "Built clear bar-chart visuals comparing category sales",
-                    "Structured report layout for quick management review"
                 ]
             }
         ];
