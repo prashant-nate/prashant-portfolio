@@ -147,7 +147,7 @@
                     </div>
 
                     <div class="absolute -top-4 -right-3 sm:-right-5 card-bg px-4 py-3 rounded-xl shadow-xl">
-                        <p class="text-xl font-extrabold text-white leading-none">2</p>
+                        <p class="text-xl font-extrabold text-white leading-none">6</p>
                         <p class="text-xs text-slate-400 mt-1">Core Finance Projects</p>
                     </div>
 
@@ -162,8 +162,8 @@
         <!-- Bottom 4-Column Stats Bar -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14">
             <div class="card-bg rounded-2xl p-6 text-center flex flex-col justify-center">
-                <p class="text-2xl sm:text-3xl font-extrabold text-white">2</p>
-                <p class="text-xs sm:text-sm text-slate-400 mt-1">Valuation &amp; SIP Projects</p>
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">6</p>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Financial Modeling &amp; Valuation Projects</p>
             </div>
             <div class="card-bg rounded-2xl p-6 text-center flex flex-col justify-center">
                 <p class="text-2xl sm:text-3xl font-extrabold text-white">1+ Year</p>
@@ -468,7 +468,7 @@
         </div>
     </section>
 
-    <!-- 04 - SELECTED PROJECTS (EXACT 2 RESUME PROJECTS IN INTERACTIVE VIEWER) -->
+    <!-- 04 - SELECTED PROJECTS (6 PROJECTS IN INTERACTIVE VIEWER) -->
     <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-slate-800/80">
         <div class="flex items-center gap-3 text-xs font-bold tracking-widest text-sky-400 uppercase mb-4">
             <span class="w-8 h-[2px] bg-sky-400"></span>
@@ -485,7 +485,7 @@
                 </p>
             </div>
             <div class="text-xs font-mono text-slate-400">
-                Project <span id="project-counter" class="text-yellow-400 font-bold">1</span> of 2
+                Project <span id="project-counter" class="text-yellow-400 font-bold">1</span> of 6
             </div>
         </div>
 
@@ -501,6 +501,10 @@
             <div class="flex items-center gap-2" id="carousel-dots">
                 <button onclick="setProject(0)" class="dot-btn h-2.5 w-8 rounded-full bg-yellow-400 transition-all"></button>
                 <button onclick="setProject(1)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
+                <button onclick="setProject(2)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
+                <button onclick="setProject(3)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
+                <button onclick="setProject(4)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
+                <button onclick="setProject(5)" class="dot-btn h-2.5 w-2.5 rounded-full bg-slate-700 hover:bg-slate-500 transition-all"></button>
             </div>
 
             <div class="flex items-center gap-3">
@@ -613,7 +617,7 @@
             }
         });
 
-        // 3. Exact 2 Core Projects Carousel
+        // 3. All 6 Core Projects Carousel
         const projects = [
             {
                 badge: "MS Excel • Nov 2026 – Dec 2026",
@@ -653,6 +657,86 @@
                     "Dynamic interactive SIP calculator comparing Bank FD (7.5%) vs. equity scenarios (12%–18%)",
                     "Rupee-cost averaging analysis across market drawdowns (Apr 2020 COVID dip vs. Jan 2026 peak)",
                     "Executive 7-slide presentation deck paired with 4-tab institutional Excel financial model"
+                ]
+            },
+            {
+                badge: "MS Excel • Model Audit",
+                title: "Financial Model Audit: Integrated 3-Statement Model",
+                desc: "Reviewed an integrated 10-year annual 3-statement financial model (FY19–FY28, in £k) as a model auditor to identify logical errors, resolve balance sheet mismatches, and verify formula consistency across all statements.",
+                tags: ["Model Auditing", "Formula Tracing", "Balance Sheet Check", "Error Debugging"],
+                metrics: [
+                    { val: "10-Yr", label: "Audit Period (FY19–28)" },
+                    { val: "0 Diff", label: "BS Check = Ok" },
+                    { val: "£k", label: "Reporting Currency" }
+                ],
+                primaryBtn: { text: "View Audit File", link: "https://docs.google.com/spreadsheets/d/1pZ1faY3-K-dVCrBFWrCQtuvAfJ6ZZWzp/edit?usp=drive_link&ouid=109149018126949174740&rtpof=true&sd=true" },
+                secondaryBtn: { text: "LinkedIn Profile", link: "https://www.linkedin.com/in/prashantnate/" },
+                previewTitle: "Model Audit Highlights",
+                previewPoints: [
+                    "Audited cash flow build from operating profits & non-cash add-backs through financing",
+                    "Identified & fixed RPI inflation indexation (2.5% p.a.) & debt interest (10%) errors",
+                    "Highlighted affected cells in yellow for clear audit trail tracking",
+                    "Fixed rounding/floating-point checks so Balance Sheet balances ('Ok') in all 10 years"
+                ]
+            },
+            {
+                badge: "MS Excel • LBO Model",
+                title: "Private Equity LBO Model: Wood & Furniture Sector",
+                desc: "Developed a fully integrated 3-statement Leveraged Buyout (LBO) model in Excel to evaluate a private equity acquisition at a 15.0x EV/EBITDA entry multiple (₹232,353M EV; ₹244,577M total sources & uses, ~28.2% investor equity).",
+                tags: ["LBO Structuring", "PPA", "Debt Waterfall", "IRR Sensitivity"],
+                metrics: [
+                    { val: "15.0x", label: "Entry EV/EBITDA" },
+                    { val: "4.89x", label: "MoM (5.0x Exit)" },
+                    { val: "~37.3%", label: "5-Yr IRR (Downside)" }
+                ],
+                primaryBtn: { text: "View LBO Model", link: "https://docs.google.com/spreadsheets/d/1DHOcRG54jEJTVTDK-v9NFL8NA2ta3khL/edit?usp=drive_link&ouid=109149018126949174740&rtpof=true&sd=true" },
+                secondaryBtn: { text: "LinkedIn Profile", link: "https://www.linkedin.com/in/prashantnate/" },
+                previewTitle: "LBO Model Architecture",
+                previewPoints: [
+                    "PPA across Revolver, Term Loan (12%, 6-yr), Subordinated Notes (14%, 8-yr) & Goodwill",
+                    "Fully linked 3-statement model with dynamic debt-cash-tax waterfall & 50% cash sweeps",
+                    "Balance Sheet balanced post-LBO with zero check variance & NOL/DTL tracking",
+                    "Two-way sensitivity tables stress-testing sponsor IRR across entry/exit multiples"
+                ]
+            },
+            {
+                badge: "MS Excel • Oct 2026",
+                title: "Equity Research & DCF Valuation — Mahindra & Mahindra Ltd.",
+                desc: "Built a 3-statement financial model (FY21–FY25 actuals; FY26–FY30 forecasts) and 3-stage FCFF DCF valuation for Mahindra & Mahindra Ltd. to assess intrinsic value against market price.",
+                tags: ["Equity Research", "3-Stage DCF", "WACC Calculation", "Financial Forecasting"],
+                metrics: [
+                    { val: "9.18%", label: "WACC (Ke 10.4%)" },
+                    { val: "₹3.90L Cr", label: "Enterprise Value" },
+                    { val: "₹2,182", label: "Target vs ₹3,600 CMP" }
+                ],
+                primaryBtn: { text: "View M&M Model", link: "https://docs.google.com/spreadsheets/d/1qXpdduQBCf89MeuaUEFe2idfYhAu1JTO/edit?usp=drive_link&ouid=109149018126949174740&rtpof=true&sd=true" },
+                secondaryBtn: { text: "LinkedIn Profile", link: "https://www.linkedin.com/in/prashantnate/" },
+                previewTitle: "M&M Valuation Summary",
+                previewPoints: [
+                    "Driver-based revenue forecast from ₹1,59,211 Cr (FY25A) to ₹2,11,382 Cr (FY29E)",
+                    "Net profit forecast from ₹14,073 Cr to ₹20,441 Cr (Diluted EPS: ₹115.06 → ₹167.13)",
+                    "3-stage FCFF DCF with 5% terminal growth rate arriving at ₹2,66,943 Cr Equity Value",
+                    "Derived target price of ₹2,182.49 (-39.38% implied downside vs ₹3,600 CMP)"
+                ]
+            },
+            {
+                badge: "MS Excel • Oct 2026 – Nov 2026",
+                title: "Project Finance Model — Steel Yard (200,000 TEU Terminal)",
+                desc: "Built a ₹208.13 crore capitalised project finance model (₹185 crore hard setup cost) for a 200,000 TEU Steel Yard terminal, covering a 3-year construction phase (with 4-quarter delay scenario) and 20-year operating life (FY26–FY48).",
+                tags: ["Project Finance", "DSCR Schedule", "Debt Structuring", "IRR Analysis"],
+                metrics: [
+                    { val: "₹208.1Cr", label: "Capitalised Cost" },
+                    { val: "1.29x", label: "Min DSCR (Avg 2.95x)" },
+                    { val: "16.01%", label: "Equity IRR vs 12.5%" }
+                ],
+                primaryBtn: { text: "View Steel Yard Model", link: "https://docs.google.com/spreadsheets/d/1H_4yTy3G_mAonIQ3qo2jTt6y6w-2yGWo/edit?usp=drive_link&ouid=109149018126949174740&rtpof=true&sd=true" },
+                secondaryBtn: { text: "LinkedIn Profile", link: "https://www.linkedin.com/in/prashantnate/" },
+                previewTitle: "Project Finance Architecture",
+                previewPoints: [
+                    "Construction phasing with 4-quarter delay & 55% debt / 45% equity (D/E 1.22x)",
+                    "Integrated IS, BS & CFS with DTL and SLM/WDV depreciation schedules",
+                    "15-year quarterly debt repayment schedule with 4-quarter moratorium",
+                    "Clears both aggressive (1.10x) & conservative (1.25x) lender DSCR thresholds"
                 ]
             }
         ];
